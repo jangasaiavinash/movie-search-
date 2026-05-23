@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding-top: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+#searchInput {
+    width: 60%;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+}
+
+#searchBtn {
+    padding: 12px 20px;
+    background: Red;
+    border: none;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    background: black;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.movie-card button {
+    background: orange;
+    border: none;
+    padding: 8px;
+    margin-top: 8px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 4px;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(6px);
+}
+
+.popup-content {
+    background: black;
+    width: 80%;
+    max-width: 500px;
+    padding: 20px;
+    margin: 80px auto;
+    border-radius: 8px;
+}
+
+.close-btn {
+    font-size: 28px;
+    float: right;
+    cursor: pointer;
+}
